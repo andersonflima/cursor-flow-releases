@@ -6,6 +6,18 @@
     <description>Atualizações do cursor-flow</description>
     <language>pt-BR</language>
     <item>
+      <title>Versão 0.1.3</title>
+      <pubDate>Thu, 31 Dec 2026 15:00:53 GMT</pubDate>
+      <sparkle:version>103</sparkle:version>
+      <sparkle:shortVersionString>0.1.3</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>cursor-flow v0.1.3: Bluetooth mais confiável e item Diagnóstico.</p>
+<ul><li>O canal Bluetooth deixou de exigir pareamento Bluetooth do sistema (que um app de barra de menus não consegue mostrar e que perfis corporativos podem bloquear). A cifra e a autenticação continuam ponta a ponta, feitas pelo próprio app. A busca do outro Mac foi reforçada, com novas tentativas.</li><li>Novo item &quot;Diagnóstico…&quot; no menu: mostra o estado e a permissão do Bluetooth, o que cada Mac enxerga e o último erro, sem nenhum código ou chave. Há um botão para copiar e mandar o texto.</li><li>Uma VPN de túnel completo costuma bloquear a rede local; o Bluetooth precisa funcionar sozinho nesse caso.</li></ul>
+<p>Esta versão chega pela atualização automática (Procurar atualizações…) a quem está na 0.1.2.</p>
+<p>Limites conhecidos: o código de pareamento é a chave permanente do par; sem sigilo adiante; o enlace Bluetooth não usa criptografia de enlace do sistema (a proteção é a cifra do app).</p>]]></description>
+      <enclosure url="https://github.com/andersonflima/cursor-flow-releases/releases/download/v0.1.3/cursor-flow-0.1.3.dmg" length="2226617" type="application/octet-stream" sparkle:edSignature="hcXa0JZlcwiQGPORZ8CgH9vJfqoLrlLcLZjdLAQ0j/i6aCIL3AA0rxZDJZUQpZRdKx3ukw0IKIDdJUy8aD9wAA=="/>
+    </item>
+    <item>
       <title>Versão 0.1.2</title>
       <pubDate>Thu, 31 Dec 2026 14:26:39 GMT</pubDate>
       <sparkle:version>102</sparkle:version>
