@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+  <channel>
+    <title>cursor-flow</title>
+    <link>https://github.com/andersonflima/cursor-flow-releases</link>
+    <description>Atualizações do cursor-flow</description>
+    <language>pt-BR</language>
+    <item>
+      <title>Versão 0.1.2</title>
+      <pubDate>Thu, 31 Dec 2026 14:26:39 GMT</pubDate>
+      <sparkle:version>102</sparkle:version>
+      <sparkle:shortVersionString>0.1.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>cursor-flow v0.1.2: ícone novo e atualização automática.</p>
+<ul><li>Ícone do app (dois monitores e um cursor cruzando) e novo glifo monocromático na barra de menus.</li><li>Atualização automática: o app verifica ao abrir e a cada 24 h, avisa com um ponto no ícone, o item &quot;Atualização disponível&quot; no topo do menu e uma notificação única por versão. A instalação só acontece quando você confirma, e cada atualização é assinada (EdDSA) e conferida antes de instalar. A única conexão de rede do app para isso é a consulta HTTPS ao feed de versões; não há telemetria.</li><li>O menu mostra a versão (&quot;CursorFlow 0.1.2&quot;) e há o item &quot;Procurar atualizações…&quot;.</li><li>&quot;Novidades da versão&quot; aparece uma vez depois de uma atualização.</li></ul>
+<p>Quem está na 0.1.1 precisa atualizar manualmente UMA vez (baixe este DMG); a partir da 0.1.2 as atualizações são automáticas. Pareamentos existentes continuam valendo.</p>
+<p>Limites conhecidos: o código de pareamento é a chave permanente do par; sem sigilo adiante; Bluetooth verificado por testes automáticos, ainda não em muitos pares de Macs.</p>]]></description>
+      <enclosure url="https://github.com/andersonflima/cursor-flow-releases/releases/download/v0.1.2/cursor-flow-0.1.2.dmg" length="2373841" type="application/octet-stream" sparkle:edSignature="FET4Z0Y7HvOS6a4Bzb/jCrdJLb3tSCsp2cAMIslcubRiiJeV33LI59t2CQnQa2kzx/EbJFfANh3r6E5tP0dgBg=="/>
+    </item>
+  </channel>
+</rss>
