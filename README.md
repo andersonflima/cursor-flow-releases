@@ -20,6 +20,12 @@ O `SHA256SUMS` lista a soma de cada arquivo; confira que a de `cursor-flow.dmg` 
 
 O app é assinado com Developer ID e notarizado pela Apple: abre com duplo clique, sem aviso de desenvolvedor não identificado.
 
+## Atualizações
+
+A partir da **0.1.2** o app se atualiza sozinho: verifica ao abrir e a cada 24 h, avisa com um ponto no ícone da barra de menus, o item **Atualização disponível** no topo do menu e uma notificação (uma por versão), e só instala depois que você confirmar. Cada atualização é assinada (EdDSA) e conferida antes de instalar. A única conexão de rede para isso é a consulta HTTPS ao feed de versões; não há telemetria. Também há **Procurar atualizações…** no menu.
+
+Quem está na **0.1.1** (ou antes) precisa atualizar **uma vez** manualmente: baixe o DMG acima. Atenção: a 0.1.0 não pareia com a 0.1.1 ou mais nova; atualize os dois Macs.
+
 ## Requisitos
 
 - Dois Macs com macOS 13 ou mais novo (Apple Silicon ou Intel).
@@ -43,6 +49,7 @@ O app é assinado com Developer ID e notarizado pela Apple: abre com duplo cliqu
 - Cifra no próprio app (ChaChaPoly) sobre qualquer ligação, com chaves por direção e rejeição de repetição. Quem não tem o código de pareamento não conecta.
 - O código de pareamento é a chave permanente do par: não o fotografe nem compartilhe a tela enquanto ele aparece. Se suspeitar, use **Desfazer pareamento** nos dois Macs.
 - Ainda sem sigilo adiante (forward secrecy): fica para uma versão seguinte.
+- As atualizações são assinadas com uma chave EdDSA; o app só instala o que a chave pública embutida confirma.
 - Teclas digitadas nunca são gravadas em log, arquivo ou telemetria.
 - A área de transferência envia só texto (até 64 KB) e ignora o que os gerenciadores de senha marcam como sigiloso.
 
